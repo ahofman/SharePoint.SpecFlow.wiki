@@ -1,3 +1,7 @@
+# Keep Credentials Out Of the Repository
+
+
+
 # Givens and Thens are idempotent; Whens are not
 
 Because test runs must be repeatable, Given operations must be idempotent.
